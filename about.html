@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        neutral: { 50: '#FAFAFA', 100: '#F5F5F5', 900: '#171717' },
+                        amber: { 600: '#D97706' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: transparent !important; }
+    </style>
+</head>
+<body class="text-neutral-900 py-20">
+
+    <div class="container mx-auto px-8">
+        <div class="flex flex-col md:flex-row gap-20 items-start">
+            <div class="md:w-1/2">
+                <h2 class="text-3xl font-semibold mb-10 text-neutral-900 tracking-tight">关于我们</h2>
+                <div class="prose prose-neutral prose-lg text-neutral-500 font-light leading-relaxed">
+                    <p class="mb-6">
+                        北京思拓合众由 PHPCMS 创始人钟胜辉于 2009 年创立，是领先的智能媒体技术解决方案提供商，获高新技术企业、“专精特新” 等资质。
+                    </p>
+                    <p class="mb-6">
+                        深耕内容技术 20 年，融媒体领域沉淀 16 年，服务 800 余家客户，承建长江云等省级平台并获多项行业大奖。近年持续战略升级，2025 年启动 “AI + 短视频 + SaaS+2B/2C” 转型，研发视频大脑、达人管家、CreBee 等核心产品并整合为 “蜂桥” 生态。
+                    </p>
+                    <p>
+                        公司坚守 “以智能内容技术赋能，成就客户与奋斗者” 的使命，聚焦智能内容技术，致力于成为全球领先的智能内容科技厂商。
+                    </p>
+                </div>
+            </div>
+            
+            <div class="md:w-1/2 w-full">
+                <div class="bg-white p-10 rounded-2xl border border-neutral-100 shadow-sm">
+                    <h3 class="text-lg font-medium mb-8 pb-4 border-b border-neutral-100 text-neutral-900">联系我们</h3>
+                    <div class="space-y-8">
+                        <div class="flex items-start gap-5">
+                            <div class="w-5 mt-1 text-center text-neutral-400"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <p class="text-sm font-medium text-neutral-900 mb-1">产品咨询</p>
+                                <p class="text-sm text-neutral-500 font-mono">contact@fengqiao.tv</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-5">
+                            <div class="w-5 mt-1 text-center text-neutral-400"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <p class="text-sm font-medium text-neutral-900 mb-1">商务合作</p>
+                                <p class="text-sm text-neutral-500 font-mono">400-888-8888</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-5">
+                            <div class="w-5 mt-1 text-center text-neutral-400"><i class="fa-brands fa-weixin"></i></div>
+                            <div>
+                                <p class="text-sm font-medium text-neutral-900 mb-1">微信咨询</p>
+                                <div class="w-24 h-24 bg-neutral-100 mt-2 flex items-center justify-center text-xs text-neutral-400 rounded">
+                                    QR Code
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

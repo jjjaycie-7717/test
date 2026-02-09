@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        neutral: { 50: '#FAFAFA', 100: '#F5F5F5', 900: '#171717' },
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: transparent !important; }
+    </style>
+</head>
+<body class="text-neutral-900 py-20">
+
+    <div class="container mx-auto px-8">
+        <div class="text-center mb-24">
+            <h2 class="text-3xl font-semibold text-neutral-900 mb-4 tracking-tight">客户案例</h2>
+            <p class="text-neutral-500 font-light">他们都选择蜂桥实现了业务增长</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+            
+            <!-- Case 1 -->
+            <div class="glass-panel rounded-2xl p-8 hover:shadow-xl transition duration-500">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="w-8 h-8 rounded bg-neutral-100 flex items-center justify-center text-neutral-600 text-xs"><i class="fa-solid fa-building-columns"></i></span>
+                    <span class="text-xs font-bold text-neutral-400 uppercase tracking-wide">政务宣传</span>
+                </div>
+                <h3 class="text-xl font-medium mb-4 text-neutral-900">某省级融媒体中心</h3>
+                <p class="text-sm text-neutral-500 mb-8 leading-relaxed">
+                    通过 “蜂桥创作 + CreBee”，实现突发新闻分钟级发布，政策解读视频传播效率提升 3 倍，覆盖用户超千万。
+                </p>
+                <div class="flex gap-3 text-xs font-mono text-neutral-400 border-t border-neutral-100 pt-6">
+                    <span>#传播效率x3</span>
+                    <span>#覆盖超千万</span>
+                </div>
+            </div>
+
+            <!-- Case 2 -->
+            <div class="glass-panel rounded-2xl p-8 hover:shadow-xl transition duration-500">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="w-8 h-8 rounded bg-neutral-100 flex items-center justify-center text-neutral-600 text-xs"><i class="fa-solid fa-bag-shopping"></i></span>
+                    <span class="text-xs font-bold text-neutral-400 uppercase tracking-wide">电商品牌</span>
+                </div>
+                <h3 class="text-xl font-medium mb-4 text-neutral-900">某美妆品牌</h3>
+                <p class="text-sm text-neutral-500 mb-8 leading-relaxed">
+                    借助 “视频大脑 + 达人管家”，素材复用率提升 60%，减少 40% 重复拍摄成本；3 个月内 GMV 增长 40%。
+                </p>
+                <div class="flex gap-3 text-xs font-mono text-neutral-400 border-t border-neutral-100 pt-6">
+                    <span>#复用率+60%</span>
+                    <span>#GMV+40%</span>
+                </div>
+            </div>
+
+            <!-- Case 3 -->
+            <div class="glass-panel rounded-2xl p-8 hover:shadow-xl transition duration-500">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="w-8 h-8 rounded bg-neutral-100 flex items-center justify-center text-neutral-600 text-xs"><i class="fa-solid fa-hashtag"></i></span>
+                    <span class="text-xs font-bold text-neutral-400 uppercase tracking-wide">MCN 机构</span>
+                </div>
+                <h3 class="text-xl font-medium mb-4 text-neutral-900">某头部 MCN</h3>
+                <p class="text-sm text-neutral-500 mb-8 leading-relaxed">
+                    通过 “CreBee + 达人管家”，管理 500 + 矩阵账号，达人合作转化效率提升 50%，运营人力成本降低 30%。
+                </p>
+                <div class="flex gap-3 text-xs font-mono text-neutral-400 border-t border-neutral-100 pt-6">
+                    <span>#效率+50%</span>
+                    <span>#成本-30%</span>
+                </div>
+            </div>
+
+            <!-- Case 4 -->
+            <div class="glass-panel rounded-2xl p-8 hover:shadow-xl transition duration-500">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="w-8 h-8 rounded bg-neutral-100 flex items-center justify-center text-neutral-600 text-xs"><i class="fa-solid fa-film"></i></span>
+                    <span class="text-xs font-bold text-neutral-400 uppercase tracking-wide">内容团队</span>
+                </div>
+                <h3 class="text-xl font-medium mb-4 text-neutral-900">某广告公司</h3>
+                <p class="text-sm text-neutral-500 mb-8 leading-relaxed">
+                    使用视频大脑的素材管理功能，整合 10 万 + 历史素材，多标签检索让素材查找时间从 30 分钟缩短至 1 分钟，跨团队协作效率提升 80%。
+                </p>
+                <div class="flex gap-3 text-xs font-mono text-neutral-400 border-t border-neutral-100 pt-6">
+                    <span>#检索1分钟</span>
+                    <span>#协作+80%</span>
+                </div>
+            </div>
+
+            <!-- Case 5 -->
+            <div class="glass-panel rounded-2xl p-8 hover:shadow-xl transition duration-500">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="w-8 h-8 rounded bg-neutral-100 flex items-center justify-center text-neutral-600 text-xs"><i class="fa-solid fa-user-pen"></i></span>
+                    <span class="text-xs font-bold text-neutral-400 uppercase tracking-wide">自媒体</span>
+                </div>
+                <h3 class="text-xl font-medium mb-4 text-neutral-900">某知识类博主</h3>
+                <p class="text-sm text-neutral-500 mb-8 leading-relaxed">
+                    使用 “蜂桥创作 + AI 精选”，实现日更 3 条专业视频，粉丝增长速度提升 2 倍，内容制作时间从 2 小时 / 条缩短至 15 分钟 / 条。
+                </p>
+                <div class="flex gap-3 text-xs font-mono text-neutral-400 border-t border-neutral-100 pt-6">
+                    <span>#涨粉x2</span>
+                    <span>#制作15分钟</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

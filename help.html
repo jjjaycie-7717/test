@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        neutral: { 50: '#FAFAFA', 100: '#F5F5F5', 900: '#171717' },
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: transparent !important; }
+    </style>
+</head>
+<body class="text-neutral-900 py-20">
+
+    <div class="container mx-auto px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-semibold text-neutral-900 mb-4 tracking-tight">帮助中心</h2>
+            <p class="text-neutral-500 font-light max-w-2xl mx-auto">
+                为帮助您快速上手各产品，高效解决使用过程中的各类疑问，我们整理了各产品专属使用手册，涵盖详细操作步骤、功能解读及常见问题解答。
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-5 gap-6 mb-20">
+            <a href="#" class="group p-8 rounded-2xl bg-white border border-neutral-100 hover:border-neutral-300 hover:shadow-lg transition-all duration-300 text-center">
+                <div class="text-2xl text-neutral-300 group-hover:text-neutral-900 mb-6 transition-colors"><i class="fa-solid fa-video"></i></div>
+                <h3 class="font-medium text-neutral-900 mb-2">蜂桥创作</h3>
+                <span class="text-xs text-neutral-400 group-hover:text-neutral-600">点击查看使用手册 &rarr;</span>
+            </a>
+            <a href="#" class="group p-8 rounded-2xl bg-white border border-neutral-100 hover:border-neutral-300 hover:shadow-lg transition-all duration-300 text-center">
+                <div class="text-2xl text-neutral-300 group-hover:text-neutral-900 mb-6 transition-colors"><i class="fa-solid fa-share-nodes"></i></div>
+                <h3 class="font-medium text-neutral-900 mb-2">CreBee</h3>
+                <span class="text-xs text-neutral-400 group-hover:text-neutral-600">点击查看使用手册 &rarr;</span>
+            </a>
+            <a href="#" class="group p-8 rounded-2xl bg-white border border-neutral-100 hover:border-neutral-300 hover:shadow-lg transition-all duration-300 text-center">
+                <div class="text-2xl text-neutral-300 group-hover:text-neutral-900 mb-6 transition-colors"><i class="fa-solid fa-hard-drive"></i></div>
+                <h3 class="font-medium text-neutral-900 mb-2">视频大脑</h3>
+                <span class="text-xs text-neutral-400 group-hover:text-neutral-600">点击查看使用手册 &rarr;</span>
+            </a>
+            <a href="#" class="group p-8 rounded-2xl bg-white border border-neutral-100 hover:border-neutral-300 hover:shadow-lg transition-all duration-300 text-center">
+                <div class="text-2xl text-neutral-300 group-hover:text-neutral-900 mb-6 transition-colors"><i class="fa-solid fa-users-viewfinder"></i></div>
+                <h3 class="font-medium text-neutral-900 mb-2">达人管家</h3>
+                <span class="text-xs text-neutral-400 group-hover:text-neutral-600">点击查看使用手册 &rarr;</span>
+            </a>
+            <a href="#" class="group p-8 rounded-2xl bg-white border border-neutral-100 hover:border-neutral-300 hover:shadow-lg transition-all duration-300 text-center">
+                <div class="text-2xl text-neutral-300 group-hover:text-neutral-900 mb-6 transition-colors"><i class="fa-solid fa-bolt"></i></div>
+                <h3 class="font-medium text-neutral-900 mb-2">AI 精选</h3>
+                <span class="text-xs text-neutral-400 group-hover:text-neutral-600">点击查看使用手册 &rarr;</span>
+            </a>
+        </div>
+
+        <div class="max-w-3xl mx-auto text-center p-10 bg-neutral-50 rounded-2xl border border-neutral-100">
+            <h3 class="text-lg font-medium text-neutral-900 mb-4">需要更多帮助？</h3>
+            <p class="text-neutral-500 mb-6 font-light">
+                若使用手册未解决您的问题，我们将安排专业人员及时为您提供一对一支持。
+            </p>
+            <a href="about.html" class="inline-flex items-center justify-center px-6 py-2.5 border border-transparent text-sm font-medium rounded-full text-white bg-neutral-900 hover:bg-neutral-800 transition-colors">
+                联系我们
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>

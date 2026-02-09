@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        neutral: { 50: '#FAFAFA', 100: '#F5F5F5', 900: '#171717' },
+                        amber: { 500: '#F59E0B' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: transparent !important; }
+    </style>
+</head>
+<body class="text-neutral-900 pb-20">
+
+    <!-- Sub-nav: Clean & Minimal -->
+    <div class="glass-header sticky top-0 z-20 border-b border-neutral-100">
+        <div class="container mx-auto px-8 py-4 flex justify-center gap-8 overflow-x-auto no-scrollbar">
+            <a href="#create" class="text-sm font-medium text-neutral-900 hover:text-amber-600 transition whitespace-nowrap">蜂桥创作</a>
+            <a href="#crebee" class="text-sm font-medium text-neutral-500 hover:text-neutral-900 transition whitespace-nowrap">CreBee</a>
+            <a href="#brain" class="text-sm font-medium text-neutral-500 hover:text-neutral-900 transition whitespace-nowrap">视频大脑</a>
+            <a href="#manager" class="text-sm font-medium text-neutral-500 hover:text-neutral-900 transition whitespace-nowrap">达人管家</a>
+            <a href="#selection" class="text-sm font-medium text-neutral-500 hover:text-neutral-900 transition whitespace-nowrap">AI 精选</a>
+        </div>
+    </div>
+
+    <div class="container mx-auto px-8 py-20 space-y-32">
+
+        <!-- 1. 蜂桥创作 -->
+        <div id="create" class="flex flex-col md:flex-row items-center gap-20 scroll-mt-32">
+            <div class="md:w-1/2">
+                <span class="text-xs font-bold text-amber-500 uppercase tracking-widest mb-2 block">Creation</span>
+                <h2 class="text-4xl font-semibold text-neutral-900 mb-6 tracking-tight">蜂桥创作</h2>
+                <p class="text-lg text-neutral-500 mb-8 leading-relaxed font-light">
+                    选择模板、导入稿件与素材，就能实现 30 秒预览效果，分钟级生成成片，让不会剪辑的用户也能轻松产出高质量专业短视频。
+                </p>
+                <ul class="space-y-4 mb-10">
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>支持移动端便捷操作，按照行业与场景分类，预置媒体快讯、栏目包装、活动宣传等专业视频模板</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>素材库实现集中管理，可导入多类型素材，或通过文档链接解析直接获取素材</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>AI 智能配音、文案优化、自动字幕、素材匹配，AI 全流程辅助创作</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>30 秒极速生成视频预览，预览效果不满意可返回编辑界面手动进行调整</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>实现分钟级完整视频生成，快速输出符合平台发布标准的视频</span>
+                    </li>
+                </ul>
+                <div class="flex items-center gap-4 text-sm text-neutral-500 mb-6">
+                    <span class="font-medium text-neutral-900">适用人群：</span>媒体记者、政务宣传人员、自媒体创作者、企业运营
+                </div>
+                <a href="https://fengqiao.tv/create/video/index.html" target="_blank" class="btn-primary px-8 py-3 rounded-full text-sm font-medium inline-block">
+                    立即体验
+                </a>
+            </div>
+            <div class="md:w-1/2">
+                <div class="rounded-2xl overflow-hidden shadow-2xl border border-neutral-100 bg-white p-2">
+                    <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?q=80&w=2000&auto=format&fit=crop" class="rounded-xl w-full h-auto grayscale-[0.2]" alt="Video Editing">
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. CreBee -->
+        <div id="crebee" class="flex flex-col md:flex-row-reverse items-center gap-20 scroll-mt-32">
+            <div class="md:w-1/2">
+                <span class="text-xs font-bold text-neutral-400 uppercase tracking-widest mb-2 block">Distribution</span>
+                <h2 class="text-4xl font-semibold text-neutral-900 mb-6 tracking-tight">CreBee</h2>
+                <p class="text-lg text-neutral-500 mb-8 leading-relaxed font-light">
+                    支持内容一键分发至 12 大主流平台，全平台账号数据自动汇总，评论、私信、弹幕集中管理。
+                </p>
+                <ul class="space-y-4 mb-10">
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>覆盖 12 大主流平台，支持视频、图文、文章多种内容类型一键多账号分发，免去重复操作，提升发布效率</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>评论、私信、弹幕集中管理，支持批量回复与管理消息，内置快捷回复模板，高效处理粉丝互动</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>全平台数据实时汇总，支持多维度对比分析，数据可导出留存，方便后续运营复盘</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>支持账号分组管理，搭配可视化发布日历，可定时发布内容，精准抢占流量高峰</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>实时追踪全网热点，支持无水印视频获取，同时可实现网盘素材云端直发</span>
+                    </li>
+                </ul>
+                <div class="flex items-center gap-4 text-sm text-neutral-500 mb-6">
+                    <span class="font-medium text-neutral-900">适用人群：</span>矩阵号运营者、MCN 机构、电商商家、营销团队
+                </div>
+                <a href="https://www.crebee.cn/" target="_blank" class="btn-secondary px-8 py-3 rounded-full text-sm font-medium inline-block">
+                    立即体验
+                </a>
+            </div>
+            <div class="md:w-1/2">
+                <div class="rounded-2xl overflow-hidden shadow-2xl border border-neutral-100 bg-white p-2">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop" class="rounded-xl w-full h-auto grayscale-[0.2]" alt="Analytics">
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. 视频大脑 -->
+        <div id="brain" class="flex flex-col md:flex-row items-center gap-20 scroll-mt-32">
+            <div class="md:w-1/2">
+                <span class="text-xs font-bold text-neutral-400 uppercase tracking-widest mb-2 block">Asset Management</span>
+                <h2 class="text-4xl font-semibold text-neutral-900 mb-6 tracking-tight">视频大脑</h2>
+                <p class="text-lg text-neutral-500 mb-8 leading-relaxed font-light">
+                    内容营销时代企业级爆款视频生产线，打通 “编 - 拍 - 剪 - 审 - 投 - 评” 全链路。
+                </p>
+                <ul class="space-y-4 mb-10">
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>支持视频、图片、文案等全格式素材存储，配备 T 级空间与本地云端双备份，通过 AI 智能标签实现多维度极速检索</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>实现素材沉淀、版本管理与高效复用，支持精细化角色权限分配与操作日志追溯，保障素材安全合规</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>自定义策划 - 创作 - 审核 - 投放全流程工作流，支持帧级批注与版本对比，提升团队协作与审核效率</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>多平台投流一体化管理，可批量搭建投放计划、智能盯盘、策略调控，自动汇总全链路数据并生成可视化报表</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>支持私有化与混合云部署，可搭建专属品牌资产库，满足企业数据合规与内容视觉统一需求</span>
+                    </li>
+                </ul>
+                <div class="flex items-center gap-4 text-sm text-neutral-500 mb-6">
+                    <span class="font-medium text-neutral-900">适用人群：</span>大型品牌方、企业营销部门、广告传媒机构、代运营团队、专业内容生产团队
+                </div>
+                <a href="https://www.shipindanao.com/" target="_blank" class="btn-secondary px-8 py-3 rounded-full text-sm font-medium inline-block">
+                    立即体验
+                </a>
+            </div>
+            <div class="md:w-1/2">
+                <div class="rounded-2xl overflow-hidden shadow-2xl border border-neutral-100 bg-white p-2">
+                    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=2070&auto=format&fit=crop" class="rounded-xl w-full h-auto grayscale-[0.2]" alt="Server Data">
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. 达人管家 -->
+        <div id="manager" class="flex flex-col md:flex-row-reverse items-center gap-20 scroll-mt-32">
+            <div class="md:w-1/2">
+                <span class="text-xs font-bold text-neutral-400 uppercase tracking-widest mb-2 block">Influencer Marketing</span>
+                <h2 class="text-4xl font-semibold text-neutral-900 mb-6 tracking-tight">达人管家</h2>
+                <p class="text-lg text-neutral-500 mb-8 leading-relaxed font-light">
+                    连接品牌与达人，实现带货与种草全链路管理。
+                </p>
+                <ul class="space-y-4 mb-10">
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>覆盖抖音、快手、视频号、小红书等平台，千万级达人库精准筛选</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>达人跟进、寄样、合作、出单全流程追踪，状态实时更新</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>员工业绩 + 部门业绩智能统计，转化漏斗分析辅助业务诊断</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>内容素材统一管理，多维度标签分组，互动数据一目了然</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>自动释放低效达人资源，优化达人公海分配，提升合作转化效率</span>
+                    </li>
+                </ul>
+                <div class="flex items-center gap-4 text-sm text-neutral-500 mb-6">
+                    <span class="font-medium text-neutral-900">适用人群：</span>品牌方、电商商家、MCN 机构、达人商务团队
+                </div>
+                <a href="https://www.darenguanjia.com/" target="_blank" class="btn-secondary px-8 py-3 rounded-full text-sm font-medium inline-block">
+                    立即体验
+                </a>
+            </div>
+            <div class="md:w-1/2">
+                <div class="rounded-2xl overflow-hidden shadow-2xl border border-neutral-100 bg-white p-2">
+                    <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=2074&auto=format&fit=crop" class="rounded-xl w-full h-auto grayscale-[0.2]" alt="Influencer">
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. AI 精选 -->
+        <div id="selection" class="flex flex-col md:flex-row items-center gap-20 scroll-mt-32">
+            <div class="md:w-1/2">
+                <span class="text-xs font-bold text-neutral-400 uppercase tracking-widest mb-2 block">Inspiration</span>
+                <h2 class="text-4xl font-semibold text-neutral-900 mb-6 tracking-tight">AI 精选</h2>
+                <p class="text-lg text-neutral-500 mb-8 leading-relaxed font-light">
+                    AI 工具聚合 + 行业趋势洞察，为创作提供灵感与工具支持。
+                </p>
+                <ul class="space-y-4 mb-10">
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>创作者排行榜，聚焦 AI 写作、绘画、编程、翻译等热门领域优质创作者</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>热门 AI 工具聚合，一站式体验</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>行业前沿资讯：AI 应用趋势、技术突破、企业案例</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>实用技术干货，覆盖 API 应用、RAG 集成、AI 工具使用技巧</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-neutral-700">
+                        <i class="fa-solid fa-check text-neutral-900 text-xs mt-1.5"></i>
+                        <span>实时更新全球 AI 领域动态，助力创作者紧跟技术潮流</span>
+                    </li>
+                </ul>
+                <div class="flex items-center gap-4 text-sm text-neutral-500 mb-6">
+                    <span class="font-medium text-neutral-900">适用人群：</span>全行业创作者、技术开发者、营销人员、AI 爱好者
+                </div>
+                <a href="https://www.9466.com/" target="_blank" class="btn-secondary px-8 py-3 rounded-full text-sm font-medium inline-block">
+                    立即体验
+                </a>
+            </div>
+            <div class="md:w-1/2">
+                <div class="rounded-2xl overflow-hidden shadow-2xl border border-neutral-100 bg-white p-2">
+                    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=2064&auto=format&fit=crop" class="rounded-xl w-full h-auto grayscale-[0.2]" alt="AI Tech">
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蜂桥 - 智能内容生态</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pale: {
+                            yellow: '#FDF6E4',
+                            accent: '#FCEDA8',
+                        },
+                        neutral: {
+                            50: '#FFFCF9', /* Cream white override */
+                            100: '#F5F5F5',
+                            800: '#2C2825', /* Warm dark */
+                            900: '#1A1816',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="overflow-hidden h-screen flex flex-col relative text-neutral-900">
+
+    <!-- 背景 -->
+    <div class="liquid-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <!-- 顶部导航栏 -->
+    <header class="glass-header h-[80px] flex-none z-50 relative">
+        <div class="container mx-auto px-8 h-full flex items-center justify-between">
+            <!-- Logo: Minimalist -->
+            <div class="flex items-center gap-3 cursor-pointer" onclick="switchPage('home.html')">
+                <div class="w-8 h-8 bg-neutral-900 rounded-xl flex items-center justify-center text-white text-sm shadow-lg">
+                    <i class="fa-solid fa-bridge"></i>
+                </div>
+                <h1 class="text-xl font-semibold tracking-tight text-neutral-900">FengQiao</h1>
+            </div>
+
+            <!-- 导航菜单: Clean text links -->
+            <nav class="hidden md:flex items-center gap-8">
+                <button onclick="switchPage('home.html')" class="nav-btn text-sm font-medium text-neutral-600 hover:text-neutral-900 transition-colors">首页</button>
+                <button onclick="switchPage('products.html')" class="nav-btn text-sm font-medium text-neutral-600 hover:text-neutral-900 transition-colors">产品矩阵</button>
+                <button onclick="switchPage('cases.html')" class="nav-btn text-sm font-medium text-neutral-600 hover:text-neutral-900 transition-colors">客户案例</button>
+                <button onclick="switchPage('help.html')" class="nav-btn text-sm font-medium text-neutral-600 hover:text-neutral-900 transition-colors">帮助中心</button>
+                <button onclick="switchPage('about.html')" class="nav-btn text-sm font-medium text-neutral-600 hover:text-neutral-900 transition-colors">关于我们</button>
+            </nav>
+
+            <!-- CTA: Minimalist -->
+            <div class="flex items-center gap-6">
+                <button class="btn-primary px-6 py-2.5 text-sm font-medium">
+                    免费试用
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 内容显示区域 - Sheet Style -->
+    <main class="flex-1 w-full relative p-4 pb-0">
+        <div class="w-full h-full glass-panel overflow-hidden rounded-t-[32px] shadow-2xl border-b-0">
+            <iframe id="contentFrame" src="home.html" title="Main Content" allowtransparency="true" style="background-color: transparent;"></iframe>
+        </div>
+    </main>
+
+    <script>
+        function switchPage(pageUrl) {
+            const frame = document.getElementById('contentFrame');
+            frame.style.opacity = '0';
+            setTimeout(() => {
+                frame.src = pageUrl;
+                frame.onload = () => {
+                    frame.style.opacity = '1';
+                };
+            }, 200);
+
+            // Update Nav Active State (Simple bolding)
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                const btnAction = btn.getAttribute('onclick');
+                if(btnAction && btnAction.includes(pageUrl)) {
+                    btn.classList.add('text-neutral-900');
+                    btn.classList.remove('text-neutral-600');
+                } else {
+                    btn.classList.remove('text-neutral-900');
+                    btn.classList.add('text-neutral-600');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
